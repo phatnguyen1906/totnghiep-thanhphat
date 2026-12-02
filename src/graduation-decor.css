@@ -1,0 +1,123 @@
+.firework-middle-left {
+  top: 39%;
+  left: 24%;
+  width: clamp(56px, 9vw, 112px);
+  animation-delay: 800ms;
+  animation-duration: 4.5s;
+}
+
+.firework-middle-right {
+  top: 43%;
+  right: 23%;
+  width: clamp(52px, 8vw, 98px);
+  animation-delay: 2.7s;
+  animation-duration: 4.7s;
+}
+
+.firework-low-left {
+  top: 66%;
+  left: 17%;
+  width: clamp(46px, 7vw, 88px);
+  animation-delay: 3.3s;
+  animation-duration: 5.1s;
+}
+
+.firework-low-right {
+  top: 63%;
+  right: 16%;
+  width: clamp(48px, 7.5vw, 92px);
+  animation-delay: 1.4s;
+  animation-duration: 4.9s;
+}
+
+.floating-diploma {
+  width: clamp(58px, 8vw, 98px);
+  filter: drop-shadow(0 7px 14px rgba(3, 18, 40, .28));
+}
+
+.hcmus-stole {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: auto;
+  filter: drop-shadow(0 12px 18px rgba(3, 18, 40, .32));
+  opacity: .92;
+  animation: stole-sway 5s ease-in-out infinite;
+  transform-origin: 50% 0;
+  scale: 1.18 1;
+}
+
+.stole-left { left: 3.5%; }
+.stole-right { right: 3.5%; animation-delay: 1s; }
+
+@keyframes stole-sway {
+  0%, 100% { transform: rotate(-2deg); }
+  50% { transform: rotate(2deg); }
+}
+
+.graduate-program {
+  color: #e2f1ff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .2em;
+  margin: 0 0 7px;
+}
+
+.graduate-program.welcome-enter { animation-delay: 1.28s; }
+
+.hcmus-stole { top: -12%; height: 112%; }
+
+@media (max-width: 600px) {
+  .firework-middle-left { top: 34%; left: 3%; width: 55px; }
+  .firework-middle-right { top: 47%; right: 3%; width: 52px; }
+  .firework-low-left { top: 68%; left: 13%; width: 48px; }
+  .firework-low-right { top: 70%; right: 13%; width: 50px; }
+  .floating-diploma { width: 51px; }
+  .hcmus-stole { top: -9%; height: 83%; opacity: .7; scale: 1.1 1; }
+  .stole-left { left: 1%; }
+  .stole-right { right: 1%; }
+  .graduate-program { font-size: 8px; letter-spacing: .12em; }
+}
+
+@media (max-width: 380px) {
+  .hcmus-stole { width: 36px; opacity: .58; }
+  .graduate-program { font-size: 7px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .firework-middle-left,
+  .firework-middle-right,
+  .firework-low-left,
+  .firework-low-right {
+    animation: none !important;
+    opacity: .3;
+  }
+}
+
+/* Anchor both stoles to the very top of the cover without clipping their tips. */
+.hcmus-stole { top: 0; height: 100%; }
+
+@media (max-width: 600px) {
+  .hcmus-stole { top: 0; height: 88%; }
+}
+
+/* Keep both stoles anchored at the top and end them around the first copy block. */
+.hcmus-stole { top: 0; height: 48%; }
+.hcmus-stole { scale: .82 1; }
+.graduate-program { font-size: 24px; letter-spacing: .22em; }
+@media (max-width: 600px) {
+  .hcmus-stole { top: 0; height: 48%; }
+  .graduate-program { font-size: 12px; letter-spacing: .12em; }
+}
+@media (max-width: 380px) {
+  .graduate-program { font-size: 10px; }
+}
+
+.thank-you-page{min-height:100svh;position:relative;display:grid;place-items:center;padding:72px 24px 92px;background:linear-gradient(145deg,#d8eaff 0%,#edf5ff 52%,#dcecff 100%);color:#18345f;overflow:hidden}.thank-you-card{position:relative;z-index:1;width:min(900px,100%);padding:76px 48px;text-align:center;background:rgba(255,255,255,.68);border:1px solid rgba(255,255,255,.95);border-radius:32px;box-shadow:0 24px 80px rgba(28,66,122,.13);backdrop-filter:blur(8px)}.thank-you-kicker{font-size:11px;font-weight:700;letter-spacing:.24em;color:#6480a5;margin:0 0 22px}.thank-you-card h2{font:500 clamp(64px,10vw,112px)/1.05 'Great Vibes',cursive;color:#24518d;margin:0}.thank-you-flourish{display:block;margin:8px auto 22px;color:#78a7db;font-size:24px}.thank-you-card>p:not(.thank-you-kicker){font:500 clamp(18px,2vw,24px)/1.6 'Playfair Display',serif;color:#405d84;margin:0 auto;max-width:680px}.thank-you-card .thank-you-signoff{font:italic clamp(20px,2.2vw,28px) 'Playfair Display',serif;color:#24518d;margin-top:20px}.thank-you-decor{z-index:0}.thank-you-decor .floating-cap{left:12%;bottom:12%;width:clamp(72px,10vw,120px)}.thank-you-page .back-to-top{z-index:1;color:#5c7597}@media(min-width:1000px){.thank-you-card{width:min(1180px,90vw);padding:110px 80px}.thank-you-kicker{font-size:20px}.thank-you-card h2{font-size:160px}.thank-you-flourish{font-size:34px;margin:14px auto 30px}.thank-you-card>p:not(.thank-you-kicker){font-size:32px}.thank-you-card .thank-you-signoff{font-size:38px;margin-top:30px}}@media(max-width:600px){.thank-you-page{padding:40px 16px 64px}.thank-you-card{padding:48px 22px;border-radius:22px}.thank-you-kicker{font-size:8px;letter-spacing:.15em}.thank-you-card h2{font-size:70px}.thank-you-card>p:not(.thank-you-kicker){font-size:17px}.thank-you-card .thank-you-signoff{font-size:20px}}
+
+/* Use the same fireworks on the thank-you page and tint its graduation cap blue. */
+.thank-you-decor .floating-cap{color:#1f4f8e;fill:rgba(42,100,169,.22);filter:drop-shadow(0 8px 18px rgba(18,53,100,.32))}
+.thank-you-decor .firework{background:repeating-conic-gradient(from 0deg,transparent 0deg 10deg,rgba(74,139,211,.95) 11deg 13deg,transparent 14deg 30deg)}
+.thank-you-decor .firework:after{background:#75a9e3;box-shadow:0 0 20px 6px rgba(83,148,218,.78)}
+.thank-you-decor .confetti{background:#3478bd}
+.thank-you-decor .confetti-two{background:#fff}

@@ -1,0 +1,27 @@
+.music-toggle {
+  position: fixed;
+  z-index: 20;
+  top: 18px;
+  right: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 0 13px;
+  border: 1px solid rgba(219, 239, 255, .5);
+  border-radius: 999px;
+  background: rgba(11, 36, 72, .72);
+  color: #f4f9ff;
+  box-shadow: 0 5px 18px rgba(0, 17, 40, .16);
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+  font: 700 8px 'DM Sans', sans-serif;
+  letter-spacing: .12em;
+}
+
+.music-toggle:hover { background: rgba(25, 70, 125, .9); }
+.music-toggle svg { color: #c8e5ff; }
+
+@media (max-width: 600px) {
+  .music-toggle { top: 13px; right: 14px; min-height: 34px; padding: 0 10px; gap: 6px; font-size: 7px; }
+}
