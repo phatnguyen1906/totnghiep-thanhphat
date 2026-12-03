@@ -43,7 +43,7 @@ export function pronouns(name) {
 
 // Tên gọi trong lá thư ("Hi ..."), nếu khác tên trong link: 'Tên trong link': 'Tên trong thư'
 const LETTER_NAMES = {
-  'NC Quỳnh Thư': 'Thư',
+  'Quỳnh Thư': 'Thư',
 };
 
 export function getMessage(recipient) {
