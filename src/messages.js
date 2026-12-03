@@ -18,6 +18,15 @@ const PRONOUN_OVERRIDES = {
   'Khải': { you: 'em', me: 'anh' },
 };
 
+// Tên hiện sau "Thân mời" trên thiệp, nếu khác với tên trong link: 'Tên trong link': 'Tên trên thiệp'
+const INVITE_NAMES = {
+  'Khải': 'em Khải',
+};
+
+export function inviteName(name) {
+  return Object.entries(INVITE_NAMES).find(([n]) => key(n) === key(name))?.[1] ?? name;
+}
+
 export function pronouns(name) {
   const custom = Object.entries(PRONOUN_OVERRIDES).find(([n]) => key(n) === key(name));
   if (custom) return custom[1];
