@@ -11,6 +11,8 @@ const TEMPLATE = `Hi {name}! Chặng đường đại học của {me} tại ĐH
 const OVERRIDES = {
   'Chun': `Hi Chun - một đứa bạn rấc ít khi đọc tin nhắn - z mà vẫn chơi thân mới tài =))
 Không đi mình cạo đầu hihi`,
+  'Ngân Hana': `Hi Ngân, một đứa bạn khùng khùng điên điên, xàm xàm nữa chứ, vậy mà cũng ráng chơi chứ hong có quen.
+Đang ở quê hong biết đi được không, nhưng nếu được thì sắp xếp tới nhaa`,
 };
 
 const key = (s) => s.normalize('NFC').trim().toLowerCase();
