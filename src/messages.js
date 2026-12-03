@@ -41,12 +41,17 @@ export function pronouns(name) {
   return { you: 'bạn', me: 'mình' };
 }
 
+// Tên gọi trong lá thư ("Hi ..."), nếu khác tên trong link: 'Tên trong link': 'Tên trong thư'
+const LETTER_NAMES = {
+  'NC Quỳnh Thư': 'Thư',
+};
+
 export function getMessage(recipient) {
   const override = Object.entries(OVERRIDES).find(([n]) => key(n) === key(recipient));
   if (override) return override[1];
   const { you, me } = pronouns(recipient);
   return TEMPLATE
-    .replaceAll('{name}', cap(recipient))
+    .replaceAll('{name}', cap(Object.entries(LETTER_NAMES).find(([n]) => key(n) === key(recipient))?.[1] ?? recipient))
     .replaceAll('{Me}', cap(me))
     .replaceAll('{me}', me)
     .replaceAll('{you}', you);
