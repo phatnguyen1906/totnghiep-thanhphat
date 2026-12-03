@@ -13,7 +13,14 @@ const OVERRIDES = {};
 const key = (s) => s.normalize('NFC').trim().toLowerCase();
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
+// Xưng hô riêng cho tên không có "anh/chị/em" ở đầu: 'Tên': { you: 'gọi người nhận', me: 'tự xưng' }
+const PRONOUN_OVERRIDES = {
+  'Khải': { you: 'em', me: 'anh' },
+};
+
 export function pronouns(name) {
+  const custom = Object.entries(PRONOUN_OVERRIDES).find(([n]) => key(n) === key(name));
+  if (custom) return custom[1];
   const first = key(name).split(/\s+/)[0];
   if (first === 'anh' || first === 'chị') return { you: first, me: 'em' };
   if (first === 'em') return { you: 'em', me: 'anh' };
