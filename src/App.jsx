@@ -3,7 +3,7 @@ import { ArrowDown, ArrowUpRight, GraduationCap, MapPin, Phone } from 'lucide-re
 
 const GRADUATE_NAME = 'Nguyễn Thành Phát';
 const DEFAULT_RECIPIENT = 'bạn';
-const EVENT_TIME = new Date('2026-12-06T15:45:00+07:00').getTime();
+const EVENT_TIME = new Date('2026-12-06T09:00:00+07:00').getTime();
 
 function getCountdown() {
   const remaining = Math.max(0, EVENT_TIME - Date.now());
@@ -134,7 +134,7 @@ export default function App() {
       <section className="details-page" id="details">
         <article className="details-card">
           <p className="details-heading" data-reveal style={{ '--reveal-delay': '0ms' }}>THƯƠNG MỜI</p>
-          <div className="event-time" data-reveal style={{ '--reveal-delay': '100ms' }}><span>15:45 – 17:00</span><i /> <span>CHỦ NHẬT</span></div>
+          <div className="event-time" data-reveal style={{ '--reveal-delay': '100ms' }}><span>09:00 – 11:00</span><i /> <span>CHỦ NHẬT</span></div>
           <div className="date-display" data-reveal style={{ '--reveal-delay': '180ms' }} aria-label="Ngày 6 tháng 12 năm 2026">
             <div className="date-side"><span>THÁNG</span><b>12</b></div>
             <strong className="date-day">06</strong>
@@ -167,7 +167,7 @@ export default function App() {
         <div className="countdown-card" data-reveal>
           <p className="countdown-kicker">CLASS OF 2026 · 06.12.2026</p>
           <h2>Cùng đếm ngược<br /><em>đến ngày vui.</em></h2>
-          <p className="countdown-subtitle">Hẹn gặp bạn lúc 15:45, Chủ Nhật ngày 6 tháng 12</p>
+          <p className="countdown-subtitle">Hẹn gặp bạn lúc 9:00, Chủ Nhật ngày 6 tháng 12</p>
           <div className="countdown-grid" aria-label="Thời gian còn lại đến lễ tốt nghiệp">
             <div className="countdown-unit"><strong>{String(countdown.days).padStart(2, '0')}</strong><span>NGÀY</span></div>
             <div className="countdown-unit"><strong>{String(countdown.hours).padStart(2, '0')}</strong><span>GIỜ</span></div>
