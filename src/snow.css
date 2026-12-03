@@ -1,0 +1,5 @@
+.snow{position:fixed;inset:0;z-index:150;pointer-events:none;overflow:hidden}
+.snow span{position:absolute;top:-12px;border-radius:50%;background:radial-gradient(circle,#fff 0%,rgba(235,245,255,.85) 55%,rgba(220,236,255,0) 100%);box-shadow:0 0 6px rgba(255,255,255,.55),0 0 2px 1px rgba(110,150,205,.35);animation-name:snow-fall,snow-sway;animation-timing-function:linear,ease-in-out;animation-iteration-count:infinite,infinite;animation-direction:normal,alternate}
+@keyframes snow-fall{to{transform:translate3d(var(--drift),105vh,0)}}
+@keyframes snow-sway{from{margin-left:-14px}to{margin-left:14px}}
+@media (prefers-reduced-motion:reduce){.snow{display:none}}
