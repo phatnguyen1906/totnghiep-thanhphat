@@ -44,5 +44,4 @@ Sửa tên người tốt nghiệp, ngày giờ và nội dung trong `src/App.js
 ## Lá thư mở đầu
 
 Khi mở thiệp, một lá thư bay vào; khách chạm để mở và đọc lời nhắn riêng, rồi bấm "Mở thiệp mời" để vào thiệp.
-Lời nhắn cho từng khách nằm trong `src/messages.js` (key là tên trong `?to=`, không phân biệt hoa/thường).
-Tên không có trong danh sách sẽ nhận lời nhắn mặc định.
+Lời nhắn nằm trong `src/messages.js` (mẫu chung có `{name}`, xưng hô tự đổi theo "anh/chị/em"; muốn viết riêng cho ai thì thêm vào `OVERRIDES`).

@@ -52,7 +52,6 @@ export default function Envelope({ recipient, sender }) {
 
       {(phase === 'letter' || phase === 'leaving') && (
         <article className="letter">
-          <p className="letter-greet">Gửi {capitalize(recipient)},</p>
           <p className="letter-body">{message}</p>
           <p className="letter-sign">— {sender}</p>
           <button type="button" className="letter-button" onClick={enter}>Mở thiệp mời →</button>
