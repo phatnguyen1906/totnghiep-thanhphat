@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import Envelope from './Envelope.jsx';
 import Snow from './Snow.jsx';
-import { inviteName, pronouns } from './messages.js';
+import { inviteName, inviteWord, pronouns } from './messages.js';
 import { ArrowDown, ArrowUpRight, GraduationCap, MapPin, Phone } from 'lucide-react';
 
 const GRADUATE_NAME = 'Nguyễn Thành Phát';
@@ -95,7 +95,7 @@ export default function App() {
           </svg>
         </div>
         <div className="welcome-content">
-          <p className="greeting welcome-enter"><span className="greeting-invite">Thân mời</span><span className="greeting-recipient">{inviteName(recipient)}</span></p>
+          <p className="greeting welcome-enter"><span className="greeting-invite">{inviteWord(recipient)}</span><span className="greeting-recipient">{inviteName(recipient)}</span></p>
           <p className="welcome-kicker welcome-enter">TRÂN TRỌNG KÍNH MỜI THAM DỰ</p>
           <h1 className="welcome-title"><span className="title-from-left">Lễ Tốt</span>{' '}<span className="title-from-right">Nghiệp</span></h1>
           <div className="welcome-rule"><span /></div>
@@ -158,7 +158,7 @@ export default function App() {
             <div className="countdown-unit"><strong>{String(countdown.minutes).padStart(2, '0')}</strong><span>PHÚT</span></div>
             <div className="countdown-unit"><strong>{String(countdown.seconds).padStart(2, '0')}</strong><span>GIÂY</span></div>
           </div>
-          <p className="countdown-signoff">Thân mời {inviteName(recipient)} · {GRADUATE_NAME}</p>
+          <p className="countdown-signoff">{inviteWord(recipient)} {inviteName(recipient)} · {GRADUATE_NAME}</p>
         </div>
         <a className="back-to-top" href="#home">QUAY LẠI LỜI MỜI ↑</a>
       </section>

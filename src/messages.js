@@ -13,6 +13,9 @@ const OVERRIDES = {
 Không đi mình cạo đầu hihi`,
   'Ngân Hana': `Hi Ngân, một đứa bạn khùng khùng điên điên, xàm xàm nữa chứ, vậy mà cũng ráng chơi chứ hong có quen.
 Đang ở quê hong biết đi được không, nhưng nếu được thì sắp xếp tới nhaa`,
+  'Gia đình cô Ngân chú Giao': `Gửi gia đình cô chú,
+Chặng đường đại học của con tại ĐH Khoa học Tự nhiên sắp khép lại bằng một cột mốc thật đáng nhớ — lễ tốt nghiệp!
+Con hy vọng sẽ được đón cô chú và Nghi đến chung vui, lưu lại vài bức ảnh kỷ niệm cùng con trong ngày ý nghĩa này.`,
 };
 
 const key = (s) => s.normalize('NFC').trim().toLowerCase();
@@ -21,12 +24,18 @@ const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 // Xưng hô riêng cho tên không có "anh/chị/em" ở đầu: 'Tên': { you: 'gọi người nhận', me: 'tự xưng' }
 const PRONOUN_OVERRIDES = {
   'Khải': { you: 'em', me: 'anh' },
+  'Gia đình cô Ngân chú Giao': { you: 'cô chú', me: 'con' },
 };
 
 // Tên hiện sau "Thân mời" trên thiệp, nếu khác với tên trong link: 'Tên trong link': 'Tên trên thiệp'
 const INVITE_NAMES = {
   'Khải': 'em Khải',
 };
+
+// Người lớn (xưng "con") nhận chữ "Kính mời" thay cho "Thân mời"
+export function inviteWord(name) {
+  return pronouns(name).me === 'con' ? 'Kính mời' : 'Thân mời';
+}
 
 export function inviteName(name) {
   return Object.entries(INVITE_NAMES).find(([n]) => key(n) === key(name))?.[1] ?? name;
