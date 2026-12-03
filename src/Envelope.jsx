@@ -18,7 +18,7 @@ export default function Envelope({ recipient, sender }) {
   function open() {
     if (phase !== 'flying') return;
     setPhase('opening');
-    window.setTimeout(() => setPhase('letter'), 1500);
+    window.setTimeout(() => setPhase('letter'), 1250);
   }
 
   function enter() {
@@ -29,7 +29,7 @@ export default function Envelope({ recipient, sender }) {
   if (phase === 'done') return null;
 
   return (
-    <div className={`intro intro-${phase}`} role="dialog" aria-label="Thư mời">
+    <div className={`intro intro-${phase}${phase !== 'flying' ? ' is-open' : ''}`} role="dialog" aria-label="Thư mời">
       <div className="intro-stars" aria-hidden="true">
         {Array.from({ length: 18 }, (_, i) => <span key={i} style={{ '--i': i, left: `${(i * 53 + 7) % 100}%`, top: `${(i * 37 + 11) % 100}%` }} />)}
       </div>
