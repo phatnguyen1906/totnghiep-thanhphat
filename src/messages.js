@@ -13,6 +13,11 @@ const OVERRIDES = {
 Không đi mình cạo đầu hihi`,
   'Ngân Hana': `Hi Ngân, một đứa bạn khùng khùng điên điên, xàm xàm nữa chứ, vậy mà cũng ráng chơi chứ hong có quen.
 Đang ở quê hong biết đi được không, nhưng nếu được thì sắp xếp tới nhaa`,
+  'Tốt Heo': `Hi Tầm và Duyên, hi, z thôi á
+Chứ nói nữa t mắc ẻ á
+Bữa đó đi sớm nheeee hihi
+Sự hiện diện của pạn rấc là important á hihi
+Trưa đi en hihi`,
   'Gia đình cô Ngân chú Giao': `Gửi gia đình cô chú,
 Chặng đường đại học của con tại ĐH Khoa học Tự nhiên sắp khép lại bằng một cột mốc thật đáng nhớ — lễ tốt nghiệp!
 Con hy vọng sẽ được đón cô chú và Nghi đến chung vui, lưu lại vài bức ảnh kỷ niệm cùng con trong ngày ý nghĩa này.`,
