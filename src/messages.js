@@ -13,7 +13,7 @@ const OVERRIDES = {};
 const key = (s) => s.normalize('NFC').trim().toLowerCase();
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
-function pronouns(name) {
+export function pronouns(name) {
   const first = key(name).split(/\s+/)[0];
   if (first === 'anh' || first === 'chị') return { you: first, me: 'em' };
   if (first === 'em') return { you: 'em', me: 'anh' };

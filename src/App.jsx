@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import Envelope from './Envelope.jsx';
 import Snow from './Snow.jsx';
+import { pronouns } from './messages.js';
 import { ArrowDown, ArrowUpRight, GraduationCap, MapPin, Phone } from 'lucide-react';
 
 const GRADUATE_NAME = 'Nguyễn Thành Phát';
@@ -23,6 +24,7 @@ function readRecipient() {
 
 export default function App() {
   const recipient = readRecipient();
+  const { you, me } = pronouns(recipient);
   const [countdown, setCountdown] = useState(getCountdown);
   useEffect(() => {
     const timer = window.setInterval(() => setCountdown(getCountdown()), 1000);
@@ -118,7 +120,7 @@ export default function App() {
             <h2>ĐẠI HỌC KHOA HỌC TỰ NHIÊN</h2>
             <p>Cơ sở 1 · 227 Nguyễn Văn Cừ, Q.5, TP.HCM</p>
             <p className="place-meet">📍 Điểm hẹn: cột cờ (đi thẳng từ cổng chính)</p>
-            <p className="place-honor">Đến chung vui và chụp ảnh cùng mình</p>
+            <p className="place-honor">Đến chung vui và chụp ảnh cùng {me}</p>
             <MapPin className="place-pin" size={23} fill="currentColor" />
           </div>
           <div className="details-actions" data-reveal style={{ '--reveal-delay': '340ms' }}>
@@ -149,7 +151,7 @@ export default function App() {
         <div className="countdown-card" data-reveal>
           <p className="countdown-kicker">CLASS OF 2026 · 06.12.2026</p>
           <h2>Cùng đếm ngược<br /><em>đến ngày vui.</em></h2>
-          <p className="countdown-subtitle">Hẹn gặp bạn lúc 9:00, Chủ Nhật ngày 6 tháng 12</p>
+          <p className="countdown-subtitle">Hẹn gặp {you} lúc 9:00, Chủ Nhật ngày 6 tháng 12</p>
           <div className="countdown-grid" aria-label="Thời gian còn lại đến lễ tốt nghiệp">
             <div className="countdown-unit"><strong>{String(countdown.days).padStart(2, '0')}</strong><span>NGÀY</span></div>
             <div className="countdown-unit"><strong>{String(countdown.hours).padStart(2, '0')}</strong><span>GIỜ</span></div>
@@ -177,8 +179,8 @@ export default function App() {
           <p className="thank-you-kicker">NGUYỄN THÀNH PHÁT · K22 CNTT – KTPM</p>
           <h2>Thank You</h2>
           <span className="thank-you-flourish" aria-hidden="true">✦</span>
-          <p>Cảm ơn bạn đã cùng mình lưu giữ khoảnh khắc đặc biệt này.</p>
-          <p className="thank-you-signoff">Hẹn gặp bạn tại lễ tốt nghiệp!</p>
+          <p>Cảm ơn {you} đã cùng {me} lưu giữ khoảnh khắc đặc biệt này.</p>
+          <p className="thank-you-signoff">Hẹn gặp {you} tại lễ tốt nghiệp!</p>
         </div>
         <a className="back-to-top" href="#home">QUAY LẠI LỜI MỜI ↑</a>
       </section>
