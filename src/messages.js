@@ -18,6 +18,10 @@ Chứ nói nữa t mắc ẻ á
 Bữa đó đi sớm nheeee hihi
 Sự hiện diện của pạn rấc là important á hihi
 Trưa đi en hihi`,
+  'Phát L': `Hi thang lon, cảm ơn vì đã đi tốt nghiệp nha
+Z đó, thử ko đi t xé nát quần hihi huhu
+Nhớ 2 đứa bây đi sớm á, nhiệm vụ rấc quan trọng
+Trưa đi en en hihi`,
   'Gia đình cô Ngân chú Giao': `Gửi gia đình cô chú,
 Chặng đường đại học của con tại ĐH Khoa học Tự nhiên sắp khép lại bằng một cột mốc thật đáng nhớ — lễ tốt nghiệp!
 Con hy vọng sẽ được đón cô chú và Nghi đến chung vui, lưu lại vài bức ảnh kỷ niệm cùng con trong ngày ý nghĩa này.`,
