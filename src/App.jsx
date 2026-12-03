@@ -148,6 +148,7 @@ export default function App() {
             <span className="place-label">TẠI ĐỊA ĐIỂM</span>
             <h2>ĐẠI HỌC KHOA HỌC TỰ NHIÊN</h2>
             <p>Cơ sở 1 · 227 Nguyễn Văn Cừ, Q.5, TP.HCM</p>
+            <p className="place-meet">📍 Điểm hẹn: cột cờ (đi thẳng từ cổng chính)</p>
             <p className="place-honor">Đến chung vui và chụp ảnh cùng mình</p>
             <MapPin className="place-pin" size={23} fill="currentColor" />
           </div>
@@ -163,7 +164,15 @@ export default function App() {
         <article className="campus-map-card" data-reveal>
           <p className="campus-map-kicker">ĐẠI HỌC KHOA HỌC TỰ NHIÊN · ĐHQG-HCM</p>
           <h2>Sơ đồ trường</h2>
-          <img src="/images/486236996_1075028167994579_5503779028502409464_n.jpg" alt="Sơ đồ khuôn viên trường Đại học Khoa học Tự nhiên" />
+          <div className="map-frame">
+            <img src="/images/486236996_1075028167994579_5503779028502409464_n.jpg" alt="Sơ đồ khuôn viên trường Đại học Khoa học Tự nhiên, điểm hẹn ở cột cờ" />
+            <div className="map-meet" style={{ left: '60.6%', top: '44.6%' }} aria-hidden="true">
+              <span className="map-meet-pulse" />
+              <MapPin className="map-meet-pin" size={34} fill="currentColor" strokeWidth={1.5} />
+              <span className="map-meet-label">Điểm hẹn · Cột cờ</span>
+            </div>
+          </div>
+          <p className="map-note"><MapPin size={15} /><span>Điểm hẹn: <b>cột cờ</b> giữa sân, đi thẳng từ <b>Cổng chính</b> vào là thấy.</span></p>
         </article>
         <a className="back-to-top" href="#home">QUAY LẠI LỜI MỜI ↑</a>
       </section>
