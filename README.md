@@ -40,3 +40,9 @@ Import repository vào Vercel, chọn framework Vite, build command `npm run bui
 ## Tùy chỉnh
 
 Sửa tên người tốt nghiệp, ngày giờ và nội dung trong `src/App.jsx`; sửa kiểu chữ, màu sắc và bố cục trong `src/styles.css` và `src/graduation-decor.css`. Ảnh và nhạc dùng từ thư mục `public/`.
+
+## Lá thư mở đầu
+
+Khi mở thiệp, một lá thư bay vào; khách chạm để mở và đọc lời nhắn riêng, rồi bấm "Mở thiệp mời" để vào thiệp.
+Lời nhắn cho từng khách nằm trong `src/messages.js` (key là tên trong `?to=`, không phân biệt hoa/thường).
+Tên không có trong danh sách sẽ nhận lời nhắn mặc định.

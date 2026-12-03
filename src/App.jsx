@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import Envelope from './Envelope.jsx';
 import { ArrowDown, ArrowUpRight, GraduationCap, MapPin, Phone } from 'lucide-react';
 
 const GRADUATE_NAME = 'Nguyễn Thành Phát';
@@ -96,6 +97,7 @@ export default function App() {
 
   return (
     <main>
+      <Envelope recipient={recipient} sender="Thành Phát" />
       <audio ref={musicRef} src="/music/graduation-music.mp3" autoPlay loop preload="auto" />
       <section className="welcome-page" id="home">
         <div className="graduation-decor" aria-hidden="true">
