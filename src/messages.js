@@ -8,7 +8,10 @@ const TEMPLATE = `Hi {name}! Chặng đường đại học của {me} tại ĐH
 {Me} rất vui và trân trọng nếu có sự hiện diện của {you} trong ngày đặc biệt này để cùng chụp ảnh, trò chuyện và lưu giữ khoảnh khắc đáng nhớ.`;
 
 // Muốn viết riêng cho ai thì thêm vào đây: 'Tên trong link': 'Lời nhắn riêng'
-const OVERRIDES = {};
+const OVERRIDES = {
+  'Chun': `Hi Chun - một đứa bạn rấc ít khi đọc tin nhắn - z mà vẫn chơi thân mới tài =))
+Không đi mình cạo đầu hihi`,
+};
 
 const key = (s) => s.normalize('NFC').trim().toLowerCase();
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
