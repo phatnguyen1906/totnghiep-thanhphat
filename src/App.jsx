@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import Envelope from './Envelope.jsx';
 import Snow from './Snow.jsx';
 import { ArrowDown, ArrowUpRight, GraduationCap, MapPin, Phone } from 'lucide-react';
@@ -24,36 +24,6 @@ function readRecipient() {
 export default function App() {
   const recipient = readRecipient();
   const [countdown, setCountdown] = useState(getCountdown);
-  const musicRef = useRef(null);
-
-  async function startMusic() {
-    const audio = musicRef.current;
-    if (!audio) return false;
-    audio.volume = 0.35;
-    try {
-      await audio.play();
-      return true;
-    } catch {
-      return false;
-    }
-  }
-
-  useEffect(() => {
-    let disposed = false;
-    const gestureEvents = ['pointerdown', 'keydown', 'touchstart'];
-    const removeGestureListeners = () => gestureEvents.forEach((event) => window.removeEventListener(event, resumeMusic));
-    const resumeMusic = async () => {
-      if (await startMusic()) removeGestureListeners();
-    };
-    void startMusic().then((playing) => {
-      if (!playing && !disposed) gestureEvents.forEach((event) => window.addEventListener(event, resumeMusic));
-    });
-    return () => {
-      disposed = true;
-      removeGestureListeners();
-    };
-  }, []);
-
   useEffect(() => {
     const timer = window.setInterval(() => setCountdown(getCountdown()), 1000);
     return () => window.clearInterval(timer);
@@ -100,7 +70,6 @@ export default function App() {
     <main>
       <Snow />
       <Envelope recipient={recipient} sender="Thành Phát" />
-      <audio ref={musicRef} src="/music/graduation-music.mp3" autoPlay loop preload="auto" />
       <section className="welcome-page" id="home">
         <div className="graduation-decor" aria-hidden="true">
           <span className="firework firework-left" />
